@@ -2,6 +2,7 @@
 version = 1
 firmware = ".pio/build/bluepill_f103c8/firmware.bin"
 elf = ".pio/build/bluepill_f103c8/firmware.elf"
+rfc2217ServerPort = 4000
 
 [[chip]]
 name = "bme280"
