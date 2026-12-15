@@ -1,0 +1,178 @@
+.fw-sim {
+  --ink: #172e27;
+  --muted: #50675d;
+  --green: #176449;
+  --line: #dce8e0;
+  --surface: #fff;
+  --paper: #f3f7f4;
+  --shadow: 0 5px 18px #193a2f08;
+  color: var(--ink);
+  background: var(--paper);
+  font: 14px/1.5 system-ui, sans-serif;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  container-type: inline-size;
+}
+.fw-sim *, .fw-sim *::before, .fw-sim *::after { box-sizing: border-box; }
+.fw-sim [hidden] { display: none !important; }
+.fw-sim .fw-workspace { max-width: 1500px; margin: auto; padding: 0 clamp(14px, 3%, 38px); }
+.fw-sim h1, .fw-sim h2, .fw-sim h3, .fw-sim p { font: inherit; margin: 0; }
+.fw-sim h1 { font-size: clamp(1.55rem, 3.5cqw, 2.25rem); font-weight: 720; line-height: 1.14; letter-spacing: -.035em; }
+.fw-sim h2 { font-size: 1.08rem; font-weight: 720; letter-spacing: -.018em; }
+.fw-sim h3 { font-size: .94rem; font-weight: 700; }
+.fw-sim p, .fw-sim .fw-subtle { color: var(--muted); }
+.fw-sim .fw-header, .fw-sim .fw-brand, .fw-sim .fw-header-right, .fw-sim .fw-row,
+.fw-sim .fw-status, .fw-sim .fw-footer { display: flex; align-items: center; gap: 12px; }
+.fw-sim .fw-header { justify-content: space-between; padding: 20px 0 16px; }
+.fw-sim .fw-brand strong { display: block; font-size: 1.25rem; font-weight: 760; letter-spacing: -.045em; line-height: 1.15; }
+.fw-sim .fw-brand small, .fw-sim .fw-eyebrow {
+  display: block; font-size: .66rem; font-weight: 750; letter-spacing: .115em; color: var(--muted);
+}
+.fw-sim .fw-brand-icon { border-radius: 12px; background: #1b6149; color: #edf8e7; width: 38px; height: 38px; padding: 5px; }
+.fw-sim .fw-brand-icon svg { width: 100%; height: 100%; }
+.fw-sim .fw-tb-logo { object-fit: contain; border-left: 1px solid var(--line); padding-left: 12px; }
+.fw-sim .fw-nav {
+  display: flex; flex-wrap: wrap; gap: 4px; padding: 5px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+}
+.fw-sim button, .fw-sim input, .fw-sim select { font: inherit; }
+.fw-sim button { cursor: pointer; }
+.fw-sim button:disabled { opacity: .55; cursor: not-allowed; }
+.fw-sim :focus-visible { outline: 2px solid #22775b; outline-offset: 3px; }
+.fw-sim .fw-nav button {
+  padding: 8px 12px; border: 0; border-radius: 7px; background: transparent;
+  color: var(--muted); font-weight: 650;
+}
+.fw-sim .fw-nav button:hover { background: #edf5ef; color: var(--green); }
+.fw-sim .fw-nav [aria-current="page"] { background: #e0efe4; color: #104b36; }
+.fw-sim .fw-nav [data-page="scenarios"] { margin-left: auto; color: var(--green); }
+.fw-sim .fw-status { min-height: 40px; justify-content: space-between; flex-wrap: wrap; gap: 2px 12px; color: var(--muted); font-size: .76rem; }
+.fw-sim .fw-status > div { display: flex; align-items: center; gap: 8px; }
+.fw-sim .fw-live { width: 7px; height: 7px; border-radius: 50%; background: #378457; }
+.fw-sim .fw-live.fw-warn { background: #ab6920; }
+.fw-sim .fw-clock, .fw-sim .fw-number, .fw-sim td { font-variant-numeric: tabular-nums; }
+.fw-sim .fw-hero {
+  overflow: hidden; display: flex; align-items: flex-start; justify-content: space-between; gap: 20px;
+  min-height: 165px; padding: clamp(18px, 3%, 34px); border-radius: 17px; color: #fff;
+  background:
+    repeating-radial-gradient(ellipse at 100% 130%, transparent 0 32px, #c2ebba13 33px 34px, transparent 35px 49px),
+    linear-gradient(115deg, #143d30 17%, #235841 100%);
+}
+.fw-sim .fw-hero p, .fw-sim .fw-hero .fw-eyebrow { color: #d4e9db; }
+.fw-sim .fw-hero h1 { margin: 7px 0; }
+.fw-sim .fw-hero .fw-actions { margin-top: 16px; }
+.fw-sim .fw-hero .fw-hero-outputs { margin-top: 9px; font-size: .8rem; }
+.fw-sim .fw-weather { text-align: right; flex: 0 0 auto; }
+.fw-sim .fw-weather strong { display: block; font-size: clamp(2rem, 6cqw, 3.7rem); font-weight: 650; line-height: 1.05; letter-spacing: -.06em; }
+.fw-sim .fw-weather small { color: #d4e9db; }
+.fw-sim .fw-intro { padding: 10px 0 14px; }
+.fw-sim .fw-intro h1 { margin: 4px 0; }
+.fw-sim .fw-panels, .fw-sim .fw-metrics, .fw-sim .fw-queue, .fw-sim .fw-controls {
+  display: grid; gap: 12px; min-width: 0;
+}
+.fw-sim .fw-panels { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: start; margin-top: 14px; }
+.fw-sim .fw-equal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fw-sim .fw-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.fw-sim .fw-stack { display: grid; gap: 12px; min-width: 0; }
+.fw-sim .fw-card {
+  min-width: 0; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 13px; padding: clamp(13px, 2%, 19px); box-shadow: var(--shadow);
+}
+.fw-sim .fw-card > h2, .fw-sim .fw-card > .fw-row:first-child { margin-bottom: 9px; }
+.fw-sim .fw-card p { margin-top: 5px; }
+.fw-sim p.fw-footnote { font-size: .77rem; }
+.fw-sim .fw-row { justify-content: space-between; }
+.fw-sim .fw-section { margin: 21px 0 9px; }
+.fw-sim .fw-metric { display: flex; flex-direction: column; align-items: flex-start; }
+.fw-sim .fw-metric span:first-child { font-weight: 650; color: var(--muted); }
+.fw-sim .fw-metric strong { font-size: 1.45rem; font-weight: 710; line-height: 1.2; margin: 5px 0 3px; }
+.fw-sim .fw-metric small { font-size: .76rem; color: var(--muted); }
+.fw-sim .fw-badge {
+  display: inline-block; font-size: .73rem; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+  background: #e5f1e8; color: #18533c; vertical-align: middle;
+}
+.fw-sim .fw-demo { background: #edf1ef; color: #475d54; font-size: .69rem; white-space: nowrap; }
+.fw-sim .fw-amber { background: #fff0d8; color: #784415; }
+.fw-sim .fw-red { background: #fbe9e7; color: #922d27; }
+.fw-sim .fw-neutral { background: #edf1ef; color: #475d54; }
+.fw-sim .fw-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.fw-sim .fw-button {
+  display: inline-block; color: #fff; background: var(--green); border: 1px solid var(--green);
+  border-radius: 8px; padding: 7px 11px; font-weight: 650; text-decoration: none; line-height: 1.4;
+}
+.fw-sim .fw-button:hover { filter: brightness(.92); }
+.fw-sim .fw-secondary { background: #fff; color: var(--green); border-color: #c7ded0; }
+.fw-sim .fw-hero .fw-secondary { background: #edf8ed; }
+.fw-sim .fw-queue { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 12px 0; }
+.fw-sim .fw-queue > div { background: var(--paper); border-radius: 8px; padding: 8px; }
+.fw-sim .fw-queue strong { display: block; font-size: 1.25rem; }
+.fw-sim .fw-queue small { display: block; color: var(--muted); }
+.fw-sim .fw-device { padding: 11px 0; border-bottom: 1px solid var(--line); }
+.fw-sim .fw-device p { font-size: .81rem; }
+.fw-sim .fw-device strong.fw-number { color: var(--green); font-size: 1.13rem; }
+.fw-sim .fw-track { margin-top: 8px; background: #eaf1ec; border-radius: 5px; height: 6px; overflow: hidden; }
+.fw-sim .fw-track > div { height: 100%; border-radius: inherit; background: #3f9569; }
+.fw-sim .fw-events { list-style: none; margin: 4px 0 12px; padding: 0; }
+.fw-sim .fw-event { display: grid; grid-template-columns: 8px minmax(0, 1fr); gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.fw-sim .fw-event:last-child { border-bottom: 0; }
+.fw-sim .fw-event i { margin-top: 7px; width: 7px; height: 7px; border-radius: 50%; background: #5a9b72; }
+.fw-sim .fw-event[data-kind="alert"] i, .fw-sim .fw-event[data-kind="fault"] i { background: #b75643; }
+.fw-sim .fw-event p { margin-top: 2px; color: var(--ink); }
+.fw-sim .fw-event small { color: var(--muted); }
+.fw-sim .fw-rule { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.fw-sim .fw-rule:last-child { border: 0; }
+.fw-sim .fw-list { padding-left: 20px; margin: 7px 0 0; }
+.fw-sim .fw-control-set { min-width: 0; border: 0; padding: 0; margin: 0; }
+.fw-sim .fw-control-set:disabled { opacity: .7; }
+.fw-sim .fw-now { position: sticky; top: 9px; }
+.fw-sim .fw-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 11px 0; }
+.fw-sim .fw-field { min-width: 0; border-bottom: 1px solid var(--line); padding: 5px 0; }
+.fw-sim .fw-field label { font-size: .83rem; font-weight: 650; }
+.fw-sim .fw-field .fw-row { gap: 4px; flex-wrap: wrap; }
+.fw-sim input[type="number"], .fw-sim select {
+  max-width: 100%; min-height: 31px; border: 1px solid #b8cec0; border-radius: 6px;
+  padding: 3px 6px; background: #fff; color: var(--ink);
+}
+.fw-sim input[type="number"] { width: 76px; font-variant-numeric: tabular-nums; }
+.fw-sim input[type="range"] { width: 100%; accent-color: var(--green); margin: 7px 0 2px; }
+.fw-sim input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--green); margin: 4px; }
+.fw-sim .fw-switch { padding: 7px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.fw-sim .fw-switch:last-child { border: 0; }
+.fw-sim .fw-preset[aria-pressed="true"] { background: #dbeee3; border-color: #72a88b; }
+.fw-sim .fw-message, .fw-sim .fw-empty { padding: 10px 13px; border-radius: 8px; background: #e5f1e8; margin-bottom: 10px; }
+.fw-sim .fw-message[data-error="true"] { background: #fff0d8; color: #784415; }
+.fw-sim .fw-content { padding-bottom: 14px; min-height: 280px; }
+.fw-sim .fw-footnote { font-size: .77rem; }
+.fw-sim .fw-footer { justify-content: space-between; flex-wrap: wrap; border-top: 1px solid var(--line); color: var(--muted); font-size: .72rem; padding: 10px 0 16px; }
+.fw-sim .fw-table { overflow: auto; margin-top: 9px; }
+.fw-sim table { width: 100%; border-collapse: collapse; font-size: .8rem; }
+.fw-sim th, .fw-sim td { white-space: nowrap; text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.fw-sim th { color: var(--muted); }
+.fw-sim .fw-chart { display: block; width: 100%; height: auto; margin-top: 6px; max-height: 220px; }
+.fw-sim .fw-legend { display: flex; flex-wrap: wrap; gap: 5px 14px; font-size: .76rem; color: var(--muted); }
+.fw-sim .fw-key { display: inline-block; width: 13px; height: 3px; margin-right: 5px; vertical-align: middle; }
+.fw-sim .fw-dialog {
+  width: min(410px, calc(100% - 28px)); max-width: 100%; color: var(--ink); padding: 21px;
+  border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 36px #17342938;
+}
+.fw-sim .fw-dialog p { margin: 8px 0 16px; }
+.fw-sim .fw-dialog::backdrop { background: #172e2770; }
+@container (max-width: 780px) {
+  .fw-sim .fw-panels { grid-template-columns: minmax(0, 1fr); }
+  .fw-sim .fw-now { position: static; }
+}
+@container (max-width: 600px) {
+  .fw-sim .fw-header { padding-top: 12px; }
+  .fw-sim .fw-header-right { gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .fw-sim .fw-tb-logo { width: 91px; padding-left: 7px; }
+  .fw-sim .fw-nav button { padding: 6px 8px; font-size: .8rem; }
+  .fw-sim .fw-nav [data-page="scenarios"] { margin-left: 0; }
+  .fw-sim .fw-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (max-width: 390px) {
+  .fw-sim .fw-controls { grid-template-columns: minmax(0, 1fr); }
+  .fw-sim .fw-brand-icon { display: none; }
+  .fw-sim .fw-hero { flex-direction: column; }
+  .fw-sim .fw-weather { text-align: left; }
+}

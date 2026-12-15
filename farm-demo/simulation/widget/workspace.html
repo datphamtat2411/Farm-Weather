@@ -1,0 +1,41 @@
+<div class="fw-sim" lang="vi">
+  <div class="fw-workspace">
+    <header class="fw-header">
+      <div class="fw-brand">
+        <span class="fw-brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M7 21c0-8 6-12 18-13-1 12-5 18-13 18-3 0-5-2-5-5Z M6 27c3-5 7-9 13-13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <div><strong>FarmWeather</strong><small>SMART AGRICULTURE</small></div>
+      </div>
+      <div class="fw-header-right">
+        <span class="fw-badge fw-demo" title="Dữ liệu từ trạm ảo, không phải số đo phần cứng">Dữ liệu demo</span>
+        <img class="fw-tb-logo" src="/assets/logo_title_black.svg" alt="ThingsBoard" width="110" height="28">
+      </div>
+    </header>
+    <nav class="fw-nav" aria-label="FarmWeather">
+      <button type="button" data-page="default">Tổng quan</button>
+      <button type="button" data-page="devices">Thiết bị</button>
+      <button type="button" data-page="automation">Tự động hóa</button>
+      <button type="button" data-page="history">Lịch sử</button>
+      <button type="button" data-page="alerts">Cảnh báo</button>
+      <button type="button" data-page="scenarios">Kịch bản</button>
+    </nav>
+    <div class="fw-status">
+      <div><span class="fw-live" data-live></span><span data-connection>Đang kết nối trạm thời tiết…</span></div>
+      <div><span data-session></span><span class="fw-clock" data-time></span></div>
+    </div>
+    <div class="fw-message" data-message role="status" hidden></div>
+    <section class="fw-content" data-content aria-labelledby="fw-page-title">
+      <div class="fw-empty" data-loading>Đang đọc trạng thái từ bộ điều khiển…</div>
+    </section>
+    <footer class="fw-footer"><span>FarmWeather · Khu canh tác 01</span><span>Smart Agriculture Mini Weather Station</span></footer>
+    <dialog class="fw-dialog" data-reset-dialog aria-labelledby="fw-reset-title">
+      <h2 id="fw-reset-title">Bắt đầu phiên mới?</h2>
+      <p>Điều kiện vận hành sẽ trở về mặc định. Lịch sử và bản ghi chờ đồng bộ vẫn được giữ lại.</p>
+      <form method="dialog" class="fw-actions">
+        <button class="fw-button fw-secondary" value="cancel" autofocus>Quay lại</button>
+        <button class="fw-button" value="reset">Bắt đầu phiên mới</button>
+      </form>
+    </dialog>
+  </div>
+</div>

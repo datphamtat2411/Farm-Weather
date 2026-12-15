@@ -9,6 +9,10 @@ MVP cho báo cáo trạm thời tiết mini. Mã nguồn tách khỏi ThingsBoar
 - Development CI: native test, build hai target PlatformIO, compile custom chip và lint Wokwi offline, không tiêu hao phút mô phỏng. Hardware acceptance chỉ chạy khi yêu cầu nghiệm thu rõ ràng (Task 17).
 - Không lưu token vào mã nguồn. Đặt WOKWI_CLI_TOKEN tại Settings > Secrets and variables > Actions.
 
+## Trình diễn web trên ThingsBoard
+
+Mở **FarmWeather | Vận hành** để trình diễn trạm ảo, điều khiển tưới và thông gió, xem lịch sử và thử các tình huống trong mục **Kịch bản**. Chạy cục bộ với ThingsBoard và PostgreSQL, độc lập với Wokwi và firmware. Xem [hướng dẫn chạy và kịch bản trình bày](simulation/README.md).
+
 ## Source provenance
 
 The farm-demo directory contains standalone project-specific firmware, tests and Edge code, not upstream ThingsBoard source. Do not stamp these files with a ThingsBoard copyright claim. The root ThingsBoard license and its restrictions remain unchanged; do not copy upstream code into this directory to evade the provenance check. Any additional licensing decision for standalone code belongs to the repository owner.
